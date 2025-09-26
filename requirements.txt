@@ -1,0 +1,32 @@
+# Core AI and ML libraries
+sentence-transformers>=2.2.0
+transformers>=4.21.0
+torch>=1.12.0
+pandas>=1.5.0
+
+# Document processing libraries
+PyMuPDF>=1.20.0  # fitz for PDF processing
+python-docx>=0.8.11
+openpyxl>=3.0.10  # for Excel files
+xlrd>=2.0.1  # for older Excel files
+
+# OpenDocument and RTF support
+odfpy>=1.4.1
+striprtf>=0.0.26
+
+# Email processing
+extract-msg>=0.28.0
+
+# PowerPoint processing
+python-pptx>=0.6.21
+
+# Image processing and OCR
+Pillow>=9.0.0
+pytesseract>=0.3.10
+
+# Visualization
+matplotlib>=3.5.0
+
+# Optional: For better performance
+numpy>=1.21.0
+scikit-learn>=1.1.0

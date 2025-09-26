@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+Lib/
+Scripts/
+
+# Build/packaging
+build/
+dist/
+*.spec
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project outputs
+sortiert/
+Sortierergebnisse.xlsx
+
+dokumente/
+share/
